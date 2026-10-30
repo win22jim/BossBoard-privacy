@@ -1,8 +1,8 @@
 # BossBoard
 
-**Business Management App for Young Entrepreneurs on iOS**
+**Business Management App for Entrepreneurs of All Ages**
 
-BossBoard helps young entrepreneurs manage their business — track customers, payments, appointments, and tasks — all from one app. No account required, fully offline, with optional iCloud sync.
+BossBoard helps entrepreneurs of all ages manage their business — track customers, payments, appointments, and tasks — all from one app, including with Siri and Shortcuts. No account required, and everything stays on your device.
 
 ## Support
 
